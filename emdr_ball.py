@@ -6,7 +6,7 @@ import math
 class EMDRBall:
     DURATION_MS = 6000
     FPS = 60
-    BALL_RADIUS = int(40 * math.sqrt(1.5))  # 50% more area → r * √1.5 ≈ 49
+    BALL_RADIUS = int(40 * math.sqrt(2))  # 100% more area → r * √2 ≈ 57
     MARGIN = 80
     BG_COLOR = "#87CEEB"      # sky blue
     BALL_COLOR = "#FFFACD"    # lemon chiffon (pale yellow)
